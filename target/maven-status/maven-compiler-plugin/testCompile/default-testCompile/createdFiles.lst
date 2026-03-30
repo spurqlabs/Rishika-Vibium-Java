@@ -1,0 +1,15 @@
+pages\BasePage.class
+stepdefinitions\LoginSteps.class
+pages\LoginPage.class
+pages\DashboardPage.class
+utils\ConfigReader.class
+pages\RecruitmentPage.class
+utils\ReportUtils.class
+utils\VibiumDriver.class
+com\automation\utils\ReportGenerator.class
+stepdefinitions\RecruitmentSteps.class
+com\automation\utils\SpurQualityPlugin.class
+utils\TestDataReader.class
+utils\LocatorReader.class
+hooks\Hooks.class
+runner\TestRunner.class

@@ -1,0 +1,15 @@
+{
+  "email": "rishika.pande@spurqlabs.com",
+  "userName": "Rishika Pande",
+  "projectName": "Playground",
+  "tool": "Spur Validator",
+  "organizationName": "SpurQLabs",
+  "designation": "SDET",
+  "report": "PostExecution",
+  "templateName": "Default Template",
+  "testExecutionAssignee": "Rishika Pande",
+  "testCaseExecutedBy": "Rishika Pande",
+  "testType": "manual",
+  "userSecretKey": "613ab722298b1f05cfce3cc9143cae6b95b7c9459871de243cf3c196b64afa15"
+}
+

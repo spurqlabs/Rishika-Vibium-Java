@@ -1,0 +1,17 @@
+{
+  "recruitmentMenuLink": "a[href*='recruitment']",
+  "candidatesTab": ".oxd-topbar-body-nav-tab:first-child",
+  "addCandidateButton": "button.oxd-button--success",
+  "firstNameInput": "input[placeholder='First Name']",
+  "middleNameInput": "input[placeholder='Middle Name']",
+  "lastNameInput": "input[placeholder='Last Name']",
+  "vacancyDropdown": ".oxd-select-wrapper",
+  "vacancyDropdownOpen": ".oxd-select-dropdown",
+  "emailInput": ".oxd-input-field-bottom-space input[placeholder='Type here']",
+  "keywordsInput": "input[placeholder='Enter comma seperated words...']",
+  "notesTextarea": ".oxd-textarea",
+  "consentCheckboxLabel": ".oxd-checkbox-wrapper label",
+  "saveButton": "button[type='submit']",
+  "applicationStageSection": ".orangehrm-recruitment-popup",
+  "candidateNameDisplay": ".orangehrm-recruit-viewport .oxd-text--p"
+}

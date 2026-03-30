@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="runner.TestRunner" time="91.604" tests="2" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="sun.desktop" value="windows"/>
+    <property name="awt.toolkit" value="sun.awt.windows.WToolkit"/>
+    <property name="java.specification.version" value="11"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="F:\Vibium demo final\Vibium demo\target\test-classes;F:\Vibium demo final\Vibium demo\target\classes;C:\Users\Rishika\.m2\repository\com\vibium\vibium\26.3.18\vibium-26.3.18.jar;C:\Users\Rishika\.m2\repository\com\google\code\gson\gson\2.11.0\gson-2.11.0.jar;C:\Users\Rishika\.m2\repository\com\google\errorprone\error_prone_annotations\2.27.0\error_prone_annotations-2.27.0.jar;C:\Users\Rishika\.m2\repository\io\cucumber\cucumber-java\7.15.0\cucumber-java-7.15.0.jar;C:\Users\Rishika\.m2\repository\io\cucumber\cucumber-core\7.15.0\cucumber-core-7.15.0.jar;C:\Users\Rishika\.m2\repository\io\cucumber\cucumber-gherkin\7.15.0\cucumber-gherkin-7.15.0.jar;C:\Users\Rishika\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.15.0\cucumber-gherkin-messages-7.15.0.jar;C:\Users\Rishika\.m2\repository\io\cucumber\gherkin\26.2.0\gherkin-26.2.0.jar;C:\Users\Rishika\.m2\repository\io\cucumber\messages\22.0.0\messages-22.0.0.jar;C:\Users\Rishika\.m2\repository\io\cucumber\tag-expressions\6.0.0\tag-expressions-6.0.0.jar;C:\Users\Rishika\.m2\repository\io\cucumber\cucumber-expressions\17.0.1\cucumber-expressions-17.0.1.jar;C:\Users\Rishika\.m2\repository\io\cucumber\datatable\7.15.0\datatable-7.15.0.jar;C:\Users\Rishika\.m2\repository\io\cucumber\cucumber-plugin\7.15.0\cucumber-plugin-7.15.0.jar;C:\Users\Rishika\.m2\repository\io\cucumber\docstring\7.15.0\docstring-7.15.0.jar;C:\Users\Rishika\.m2\repository\io\cucumber\html-formatter\20.4.0\html-formatter-20.4.0.jar;C:\Users\Rishika\.m2\repository\io\cucumber\junit-xml-formatter\0.2.0\junit-xml-formatter-0.2.0.jar;C:\Users\Rishika\.m2\repository\io\cucumber\ci-environment\10.0.0\ci-environment-10.0.0.jar;C:\Users\Rishika\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Rishika\.m2\repository\io\cucumber\cucumber-junit-platform-engine\7.15.0\cucumber-junit-platform-engine-7.15.0.jar;C:\Users\Rishika\.m2\repository\org\junit\platform\junit-platform-engine\1.10.1\junit-platform-engine-1.10.1.jar;C:\Users\Rishika\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Rishika\.m2\repository\org\junit\platform\junit-platform-commons\1.10.1\junit-platform-commons-1.10.1.jar;C:\Users\Rishika\.m2\repository\io\cucumber\cucumber-picocontainer\7.15.0\cucumber-picocontainer-7.15.0.jar;C:\Users\Rishika\.m2\repository\org\picocontainer\picocontainer\2.15\picocontainer-2.15.jar;C:\Users\Rishika\.m2\repository\org\junit\platform\junit-platform-suite\1.10.2\junit-platform-suite-1.10.2.jar;C:\Users\Rishika\.m2\repository\org\junit\platform\junit-platform-suite-api\1.10.2\junit-platform-suite-api-1.10.2.jar;C:\Users\Rishika\.m2\repository\org\junit\platform\junit-platform-suite-engine\1.10.2\junit-platform-suite-engine-1.10.2.jar;C:\Users\Rishika\.m2\repository\org\junit\platform\junit-platform-suite-commons\1.10.2\junit-platform-suite-commons-1.10.2.jar;C:\Users\Rishika\.m2\repository\org\junit\platform\junit-platform-launcher\1.10.2\junit-platform-launcher-1.10.2.jar;C:\Users\Rishika\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\Rishika\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\Rishika\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.16.1\jackson-databind-2.16.1.jar;C:\Users\Rishika\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.16.1\jackson-annotations-2.16.1.jar;C:\Users\Rishika\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.16.1\jackson-core-2.16.1.jar;C:\Users\Rishika\.m2\repository\org\apache\logging\log4j\log4j-api\2.22.1\log4j-api-2.22.1.jar;C:\Users\Rishika\.m2\repository\org\apache\logging\log4j\log4j-core\2.22.1\log4j-core-2.22.1.jar;C:\Users\Rishika\.m2\repository\com\aventstack\extentreports\5.1.1\extentreports-5.1.1.jar;C:\Users\Rishika\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar;C:\Users\Rishika\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\Rishika\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar;C:\Users\Rishika\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar;C:\Users\Rishika\.m2\repository\org\assertj\assertj-core\3.25.3\assertj-core-3.25.3.jar;C:\Users\Rishika\.m2\repository\net\bytebuddy\byte-buddy\1.14.11\byte-buddy-1.14.11.jar;C:\Users\Rishika\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.3.1\httpclient5-5.3.1.jar;C:\Users\Rishika\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.2.4\httpcore5-5.2.4.jar;C:\Users\Rishika\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.2.4\httpcore5-h2-5.2.4.jar;C:\Users\Rishika\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\Rishika\.m2\repository\org\testng\testng\7.0.0\testng-7.0.0.jar;C:\Users\Rishika\.m2\repository\com\beust\jcommander\1.72\jcommander-1.72.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="cucumber.junit-platform.naming-strategy" value="long"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://openjdk.java.net/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="java.vm.specification.version" value="11"/>
+    <property name="os.name" value="Windows 10"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-11\bin"/>
+    <property name="sun.java.command" value="C:\Users\Rishika\AppData\Local\Temp\surefire3510593476310042014\surefirebooter-20260330125421329_3.jar C:\Users\Rishika\AppData\Local\Temp\surefire3510593476310042014 2026-03-30T12-54-19_886-jvmRun1 surefire-20260330125421329_1tmp surefire_0-20260330125421329_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="F:\Vibium demo final\Vibium demo\target\test-classes;F:\Vibium demo final\Vibium demo\target\classes;C:\Users\Rishika\.m2\repository\com\vibium\vibium\26.3.18\vibium-26.3.18.jar;C:\Users\Rishika\.m2\repository\com\google\code\gson\gson\2.11.0\gson-2.11.0.jar;C:\Users\Rishika\.m2\repository\com\google\errorprone\error_prone_annotations\2.27.0\error_prone_annotations-2.27.0.jar;C:\Users\Rishika\.m2\repository\io\cucumber\cucumber-java\7.15.0\cucumber-java-7.15.0.jar;C:\Users\Rishika\.m2\repository\io\cucumber\cucumber-core\7.15.0\cucumber-core-7.15.0.jar;C:\Users\Rishika\.m2\repository\io\cucumber\cucumber-gherkin\7.15.0\cucumber-gherkin-7.15.0.jar;C:\Users\Rishika\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.15.0\cucumber-gherkin-messages-7.15.0.jar;C:\Users\Rishika\.m2\repository\io\cucumber\gherkin\26.2.0\gherkin-26.2.0.jar;C:\Users\Rishika\.m2\repository\io\cucumber\messages\22.0.0\messages-22.0.0.jar;C:\Users\Rishika\.m2\repository\io\cucumber\tag-expressions\6.0.0\tag-expressions-6.0.0.jar;C:\Users\Rishika\.m2\repository\io\cucumber\cucumber-expressions\17.0.1\cucumber-expressions-17.0.1.jar;C:\Users\Rishika\.m2\repository\io\cucumber\datatable\7.15.0\datatable-7.15.0.jar;C:\Users\Rishika\.m2\repository\io\cucumber\cucumber-plugin\7.15.0\cucumber-plugin-7.15.0.jar;C:\Users\Rishika\.m2\repository\io\cucumber\docstring\7.15.0\docstring-7.15.0.jar;C:\Users\Rishika\.m2\repository\io\cucumber\html-formatter\20.4.0\html-formatter-20.4.0.jar;C:\Users\Rishika\.m2\repository\io\cucumber\junit-xml-formatter\0.2.0\junit-xml-formatter-0.2.0.jar;C:\Users\Rishika\.m2\repository\io\cucumber\ci-environment\10.0.0\ci-environment-10.0.0.jar;C:\Users\Rishika\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Rishika\.m2\repository\io\cucumber\cucumber-junit-platform-engine\7.15.0\cucumber-junit-platform-engine-7.15.0.jar;C:\Users\Rishika\.m2\repository\org\junit\platform\junit-platform-engine\1.10.1\junit-platform-engine-1.10.1.jar;C:\Users\Rishika\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Rishika\.m2\repository\org\junit\platform\junit-platform-commons\1.10.1\junit-platform-commons-1.10.1.jar;C:\Users\Rishika\.m2\repository\io\cucumber\cucumber-picocontainer\7.15.0\cucumber-picocontainer-7.15.0.jar;C:\Users\Rishika\.m2\repository\org\picocontainer\picocontainer\2.15\picocontainer-2.15.jar;C:\Users\Rishika\.m2\repository\org\junit\platform\junit-platform-suite\1.10.2\junit-platform-suite-1.10.2.jar;C:\Users\Rishika\.m2\repository\org\junit\platform\junit-platform-suite-api\1.10.2\junit-platform-suite-api-1.10.2.jar;C:\Users\Rishika\.m2\repository\org\junit\platform\junit-platform-suite-engine\1.10.2\junit-platform-suite-engine-1.10.2.jar;C:\Users\Rishika\.m2\repository\org\junit\platform\junit-platform-suite-commons\1.10.2\junit-platform-suite-commons-1.10.2.jar;C:\Users\Rishika\.m2\repository\org\junit\platform\junit-platform-launcher\1.10.2\junit-platform-launcher-1.10.2.jar;C:\Users\Rishika\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\Rishika\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\Rishika\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.16.1\jackson-databind-2.16.1.jar;C:\Users\Rishika\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.16.1\jackson-annotations-2.16.1.jar;C:\Users\Rishika\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.16.1\jackson-core-2.16.1.jar;C:\Users\Rishika\.m2\repository\org\apache\logging\log4j\log4j-api\2.22.1\log4j-api-2.22.1.jar;C:\Users\Rishika\.m2\repository\org\apache\logging\log4j\log4j-core\2.22.1\log4j-core-2.22.1.jar;C:\Users\Rishika\.m2\repository\com\aventstack\extentreports\5.1.1\extentreports-5.1.1.jar;C:\Users\Rishika\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar;C:\Users\Rishika\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\Rishika\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar;C:\Users\Rishika\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar;C:\Users\Rishika\.m2\repository\org\assertj\assertj-core\3.25.3\assertj-core-3.25.3.jar;C:\Users\Rishika\.m2\repository\net\bytebuddy\byte-buddy\1.14.11\byte-buddy-1.14.11.jar;C:\Users\Rishika\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.3.1\httpclient5-5.3.1.jar;C:\Users\Rishika\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.2.4\httpcore5-5.2.4.jar;C:\Users\Rishika\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.2.4\httpcore5-h2-5.2.4.jar;C:\Users\Rishika\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\Rishika\.m2\repository\org\testng\testng\7.0.0\testng-7.0.0.jar;C:\Users\Rishika\.m2\repository\com\beust\jcommander\1.72\jcommander-1.72.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\Rishika"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2023-07-18"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-11"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="F:\Vibium demo final\Vibium demo"/>
+    <property name="java.vm.compressedOopsMode" value="32-bit"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.awt.graphicsenv" value="sun.awt.Win32GraphicsEnvironment"/>
+    <property name="surefire.real.class.path" value="C:\Users\Rishika\AppData\Local\Temp\surefire3510593476310042014\surefirebooter-20260330125421329_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="11.0.20+9-LTS-256"/>
+    <property name="user.name" value="Rishika"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="Cp1252"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="18.9"/>
+    <property name="localRepository" value="C:\Users\Rishika\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\Rishika\AppData\Local\Temp\"/>
+    <property name="java.version" value="11.0.20"/>
+    <property name="cucumber.filter.tags" value="@recruitment"/>
+    <property name="user.dir" value="F:\Vibium demo final\Vibium demo"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="java.awt.printerjob" value="sun.awt.windows.WPrinterJob"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-11\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;c:\Users\Rishika\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\Rishika\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Users\Rishika\maven\apache-maven-3.9.14\bin;C:\Users\Rishika\AppData\Local\Programs\Microsoft VS Code;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Java\jdk-11\bin;C:\Program Files\Git\cmd;C:\Program Files\dotnet\;C:\Users\Rishika\AppData\Local\nvm;C:\nvm4w\nodejs;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Java\jdk-11\bin;C:\Program Files\Git\cmd;C:\Program Files\dotnet\;C:\Users\Rishika\AppData\Local\nvm;C:\nvm4w\nodejs;C:\Users\Rishika\maven\apache-maven-3.9.14\bin;c:\Users\Rishika\.vscode\extensions\vscjava.vscode-java-debug-0.58.5\bundled\scripts\noConfigScripts;."/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.info" value="mixed mode"/>
+    <property name="java.vm.version" value="11.0.20+9-LTS-256"/>
+    <property name="java.specification.maintenance.version" value="2"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="55.0"/>
+  </properties>
+  <testcase name="OrangeHRM Login - Successful login with valid credentials" classname="OrangeHRM Login" time="32.484">
+    <system-out><![CDATA[12:54:27.044 [main] INFO  hooks.Hooks - === Vibium Automation Suite Starting ===
+12:54:27.443 [main] INFO  utils.ConfigReader - Configuration loaded successfully
+12:54:28.485 [main] INFO  utils.ReportUtils - ExtentReport initialised at: reports/extent-report-20260330_125427.html
+
+@login @smoke @positive
+Scenario: Successful login with valid credentials     &amp#27;[90m# features/login.feature:8&amp#27;[0m
+12:54:29.047 [main] INFO  hooks.Hooks - --- Starting Scenario: Successful login with valid credentials ---
+12:54:29.068 [main] INFO  utils.ReportUtils - Started test: Successful login with valid credentials
+12:54:29.070 [main] INFO  utils.ScenarioContext - Loaded test data for feature: login
+12:54:29.071 [main] INFO  utils.VibiumDriver - Starting Vibium browser
+12:54:35.525 [main] INFO  utils.VibiumDriver - Vibium browser started (headless=false)
+12:54:35.536 [main] INFO  utils.LocatorReader - Loaded locators for page: loginPage
+12:54:35.538 [main] INFO  utils.LocatorReader - Loaded locators for page: dashboardPage
+12:54:35.544 [main] INFO  utils.ReportUtils - Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+12:54:35.544 [main] INFO  utils.ReportUtils - Opening login page: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+12:54:35.544 [main] INFO  utils.VibiumDriver - navigate ? https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+12:54:56.609 [main] INFO  utils.ReportUtils - PASS: Login page loaded successfully
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe user is on the OrangeHRM login page&amp#27;[0m       &amp#27;[90m# stepdefinitions.LoginSteps.theUserIsOnTheLoginPage()&amp#27;[0m
+12:54:56.609 [main] INFO  utils.ReportUtils - Entering credentials — username: Admin
+12:54:56.609 [main] INFO  utils.ReportUtils - Entering username: Admin
+12:54:56.628 [main] INFO  utils.VibiumDriver - fill 'input[name='username']' ? 'Admin'
+12:54:56.670 [main] INFO  utils.ReportUtils - Entering password
+12:54:56.690 [main] INFO  utils.VibiumDriver - fill 'input[name='password']' ? 'admin123'
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe user enters valid username and password&amp#27;[0m    &amp#27;[90m# stepdefinitions.LoginSteps.theUserEntersValidCredentials()&amp#27;[0m
+12:54:56.724 [main] INFO  utils.ReportUtils - Clicking Login button
+12:54:56.744 [main] INFO  utils.VibiumDriver - screenshot ? reports/screenshots/before_login_click_20260330_125456.png
+12:54:57.181 [main] INFO  utils.ReportUtils - Clicking Login button
+12:54:57.186 [main] INFO  utils.VibiumDriver - click 'button[type='submit']'
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe user clicks the Login button&amp#27;[0m                &amp#27;[90m# stepdefinitions.LoginSteps.theUserClicksTheLoginButton()&amp#27;[0m
+12:54:57.324 [main] INFO  utils.VibiumDriver - waitForUrl: dashboard
+12:55:00.237 [main] INFO  utils.VibiumDriver - screenshot ? reports/screenshots/after_successful_login_20260330_125500.png
+12:55:00.637 [main] INFO  utils.ReportUtils - PASS: Successfully redirected to Dashboard. URL: https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe user should be redirected to the dashboard&amp#27;[0m &amp#27;[90m# stepdefinitions.LoginSteps.theUserShouldBeRedirectedToDashboard()&amp#27;[0m
+12:55:00.662 [main] INFO  utils.ReportUtils - PASS: Dashboard title verified: Dashboard
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe dashboard title should be correct&amp#27;[0m           &amp#27;[90m# stepdefinitions.LoginSteps.theDashboardTitleShouldBeCorrect()&amp#27;[0m
+12:55:00.662 [main] INFO  hooks.Hooks - Scenario PASSED: Successful login with valid credentials
+12:55:00.662 [main] INFO  utils.ReportUtils - PASS: Scenario passed: Successful login with valid credentials
+12:55:01.104 [main] INFO  utils.VibiumDriver - Vibium browser stopped
+12:55:01.104 [main] INFO  hooks.Hooks - --- Finished Scenario: Successful login with valid credentials ---
+]]></system-out>
+  </testcase>
+  <testcase name="OrangeHRM Recruitment - Add Candidate - Add a new candidate and logout" classname="OrangeHRM Recruitment - Add Candidate" time="51.002">
+    <system-out><![CDATA[
+@recruitment @smoke @positive
+Scenario: Add a new candidate and logout                &amp#27;[90m# features/recruitment.feature:8&amp#27;[0m
+12:55:01.147 [main] INFO  hooks.Hooks - --- Starting Scenario: Add a new candidate and logout ---
+12:55:01.148 [main] INFO  utils.ReportUtils - Started test: Add a new candidate and logout
+12:55:01.149 [main] INFO  utils.ScenarioContext - Loaded test data for feature: recruitment
+12:55:01.149 [main] INFO  utils.VibiumDriver - Starting Vibium browser
+12:55:03.145 [main] INFO  utils.VibiumDriver - Vibium browser started (headless=false)
+12:55:03.146 [main] INFO  utils.ReportUtils - Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+12:55:03.147 [main] INFO  utils.ReportUtils - Opening login page: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+12:55:03.147 [main] INFO  utils.VibiumDriver - navigate ? https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+12:55:08.555 [main] INFO  utils.ReportUtils - PASS: Login page loaded successfully
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32mthe user is on the OrangeHRM login page&amp#27;[0m         &amp#27;[90m# stepdefinitions.LoginSteps.theUserIsOnTheLoginPage()&amp#27;[0m
+12:55:08.555 [main] INFO  utils.ReportUtils - Entering credentials — username: Admin
+12:55:08.555 [main] INFO  utils.ReportUtils - Entering username: Admin
+12:55:08.588 [main] INFO  utils.VibiumDriver - fill 'input[name='username']' ? 'Admin'
+12:55:08.625 [main] INFO  utils.ReportUtils - Entering password
+12:55:08.631 [main] INFO  utils.VibiumDriver - fill 'input[name='password']' ? 'admin123'
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe user enters valid username and password&amp#27;[0m      &amp#27;[90m# stepdefinitions.LoginSteps.theUserEntersValidCredentials()&amp#27;[0m
+12:55:08.694 [main] INFO  utils.ReportUtils - Clicking Login button
+12:55:08.694 [main] INFO  utils.VibiumDriver - screenshot ? reports/screenshots/before_login_click_20260330_125508.png
+12:55:09.150 [main] INFO  utils.ReportUtils - Clicking Login button
+12:55:09.156 [main] INFO  utils.VibiumDriver - click 'button[type='submit']'
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe user clicks the Login button&amp#27;[0m                  &amp#27;[90m# stepdefinitions.LoginSteps.theUserClicksTheLoginButton()&amp#27;[0m
+12:55:09.293 [main] INFO  utils.VibiumDriver - waitForUrl: dashboard
+12:55:12.100 [main] INFO  utils.VibiumDriver - screenshot ? reports/screenshots/after_successful_login_20260330_125512.png
+12:55:12.444 [main] INFO  utils.ReportUtils - PASS: Successfully redirected to Dashboard. URL: https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe user should be redirected to the dashboard&amp#27;[0m   &amp#27;[90m# stepdefinitions.LoginSteps.theUserShouldBeRedirectedToDashboard()&amp#27;[0m
+12:55:12.444 [main] INFO  utils.LocatorReader - Loaded locators for page: recruitmentPage
+12:55:12.444 [main] INFO  utils.ReportUtils - Navigating to Recruitment module
+12:55:12.444 [main] INFO  utils.ReportUtils - Clicking Recruitment sidebar menu item
+12:55:12.456 [main] INFO  utils.VibiumDriver - click 'a[href*='recruitment']'
+12:55:16.753 [main] INFO  utils.ReportUtils - PASS: Recruitment module loaded
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe user navigates to the Recruitment module&amp#27;[0m     &amp#27;[90m# stepdefinitions.RecruitmentSteps.theUserNavigatesToRecruitmentModule()&amp#27;[0m
+12:55:16.758 [main] INFO  utils.ReportUtils - Opening Add Candidate form
+12:55:16.759 [main] INFO  utils.ReportUtils - Navigating to Add Candidate page: https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/addCandidate
+12:55:16.760 [main] INFO  utils.VibiumDriver - navigate ? https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/addCandidate
+12:55:20.645 [main] INFO  utils.ReportUtils - PASS: Add Candidate form loaded
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe user clicks the Add Candidate button&amp#27;[0m          &amp#27;[90m# stepdefinitions.RecruitmentSteps.theUserClicksAddCandidateButton()&amp#27;[0m
+12:55:20.647 [main] INFO  utils.ReportUtils - Filling First Name: John
+12:55:20.655 [main] INFO  utils.VibiumDriver - fill 'input[placeholder='First Name']' ? 'John'
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe user fills the candidate first name&amp#27;[0m           &amp#27;[90m# stepdefinitions.RecruitmentSteps.theUserFillsFirstName()&amp#27;[0m
+12:55:20.676 [main] INFO  utils.ReportUtils - Filling Middle Name: Michael
+12:55:20.682 [main] INFO  utils.VibiumDriver - fill 'input[placeholder='Middle Name']' ? 'Michael'
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe user fills the candidate middle name&amp#27;[0m          &amp#27;[90m# stepdefinitions.RecruitmentSteps.theUserFillsMiddleName()&amp#27;[0m
+12:55:20.738 [main] INFO  utils.ReportUtils - Filling Last Name: Smith
+12:55:20.746 [main] INFO  utils.VibiumDriver - fill 'input[placeholder='Last Name']' ? 'Smith'
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe user fills the candidate last name&amp#27;[0m            &amp#27;[90m# stepdefinitions.RecruitmentSteps.theUserFillsLastName()&amp#27;[0m
+12:55:20.780 [main] INFO  utils.ReportUtils - Selecting vacancy: CV_SDE Software Engineer
+12:55:20.788 [main] INFO  utils.VibiumDriver - click '.oxd-select-wrapper'
+12:55:20.915 [main] INFO  utils.VibiumDriver - evaluate: Array.from(document.querySelectorAll('.oxd-select-option span')).find(el => el.textContent.trim() === 'CV_SDE Software Engineer').click()
+12:55:20.923 [main] INFO  utils.ReportUtils - PASS: Vacancy selected: CV_SDE Software Engineer
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe user selects the vacancy&amp#27;[0m                      &amp#27;[90m# stepdefinitions.RecruitmentSteps.theUserSelectsVacancy()&amp#27;[0m
+12:55:20.924 [main] INFO  utils.ReportUtils - Filling Email: john.recruit@email.com
+12:55:20.929 [main] INFO  utils.VibiumDriver - fill '.oxd-input-field-bottom-space input[placeholder='Type here']' ? 'john.recruit@email.com'
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe user enters the candidate email&amp#27;[0m               &amp#27;[90m# stepdefinitions.RecruitmentSteps.theUserEntersCandidateEmail()&amp#27;[0m
+12:55:20.971 [main] INFO  utils.ReportUtils - Filling Contact Number: +15559876543
+12:55:20.972 [main] INFO  utils.VibiumDriver - evaluate: var setter = Object.getOwnPropertyDescriptor(window.HTMLInputElement.prototype, 'value').set;var inp = document.querySelectorAll('input[placeholder="Type here"]')[1];setter.call(inp, '+15559876543');inp.dispatchEvent(new Event('input', {bubbles: true}));
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe user enters the candidate contact number&amp#27;[0m      &amp#27;[90m# stepdefinitions.RecruitmentSteps.theUserEntersCandidateContact()&amp#27;[0m
+12:55:21.013 [main] INFO  utils.ReportUtils - Filling Keywords: Java, Spring Boot, Microservices, AWS
+12:55:21.060 [main] INFO  utils.VibiumDriver - fill 'input[placeholder='Enter comma seperated words...']' ? 'Java, Spring Boot, Microservices, AWS'
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe user enters the candidate keywords&amp#27;[0m            &amp#27;[90m# stepdefinitions.RecruitmentSteps.theUserEntersCandidateKeywords()&amp#27;[0m
+12:55:21.122 [main] INFO  utils.ReportUtils - Filling Notes
+12:55:21.122 [main] INFO  utils.VibiumDriver - type '.oxd-textarea' ? 'Strong candidate with 5 years of SE experience.'
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe user enters the candidate notes&amp#27;[0m               &amp#27;[90m# stepdefinitions.RecruitmentSteps.theUserEntersCandidateNotes()&amp#27;[0m
+12:55:21.475 [main] INFO  utils.ReportUtils - Checking Consent to keep data
+12:55:21.475 [main] INFO  utils.VibiumDriver - evaluate: document.querySelector('.oxd-checkbox-wrapper label').click()
+12:55:21.481 [main] INFO  utils.ReportUtils - PASS: Consent checkbox checked
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe user checks the consent to keep data checkbox&amp#27;[0m &amp#27;[90m# stepdefinitions.RecruitmentSteps.theUserChecksConsentCheckbox()&amp#27;[0m
+12:55:21.482 [main] INFO  utils.ReportUtils - Saving candidate form
+12:55:21.482 [main] INFO  utils.ReportUtils - Clicking Save button
+12:55:21.482 [main] INFO  utils.VibiumDriver - screenshot ? reports/screenshots/before_save_candidate_20260330_125521.png
+12:55:22.407 [main] INFO  utils.VibiumDriver - click 'button[type='submit']'
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe user saves the candidate&amp#27;[0m                      &amp#27;[90m# stepdefinitions.RecruitmentSteps.theUserSavesTheCandidate()&amp#27;[0m
+12:55:44.480 [main] INFO  utils.ReportUtils - Navigated to: 
+12:55:44.481 [main] INFO  utils.VibiumDriver - screenshot ? reports/screenshots/candidate_saved_successfully_20260330_125544.png
+12:55:44.792 [main] INFO  utils.ReportUtils - PASS: Candidate saved successfully. URL: 
+12:55:44.793 [main] INFO  utils.ReportUtils - PASS: Candidate saved — redirected to Application Stage page
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe candidate should be saved successfully&amp#27;[0m       &amp#27;[90m# stepdefinitions.RecruitmentSteps.theCandidateShouldBeSavedSuccessfully()&amp#27;[0m
+12:55:44.795 [main] INFO  utils.ReportUtils - Logging out of the application
+12:55:44.796 [main] INFO  utils.ReportUtils - Logging out
+12:55:45.376 [main] INFO  utils.VibiumDriver - click '.oxd-userdropdown-tab'
+12:55:45.552 [main] INFO  utils.VibiumDriver - click 'a[href*='logout']'
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe user logs out of the application&amp#27;[0m             &amp#27;[90m# stepdefinitions.RecruitmentSteps.theUserLogsOutOfTheApplication()&amp#27;[0m
+12:55:46.144 [main] INFO  utils.VibiumDriver - waitForUrl: /auth/login
+12:55:51.432 [main] INFO  utils.VibiumDriver - screenshot ? reports/screenshots/after_logout_20260330_125551.png
+12:55:51.675 [main] INFO  utils.ReportUtils - PASS: Successfully logged out — Login page displayed
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe user should be on the OrangeHRM login page&amp#27;[0m   &amp#27;[90m# stepdefinitions.RecruitmentSteps.theUserShouldBeOnLoginPage()&amp#27;[0m
+12:55:51.677 [main] INFO  hooks.Hooks - Scenario PASSED: Add a new candidate and logout
+12:55:51.678 [main] INFO  utils.ReportUtils - PASS: Scenario passed: Add a new candidate and logout
+12:55:52.121 [main] INFO  utils.VibiumDriver - Vibium browser stopped
+12:55:52.121 [main] INFO  hooks.Hooks - --- Finished Scenario: Add a new candidate and logout ---
+]]></system-out>
+  </testcase>
+</testsuite>

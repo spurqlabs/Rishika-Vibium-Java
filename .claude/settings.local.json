@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mvn --version)",
+      "Bash(where vibium:*)",
+      "Bash(where mvn:*)",
+      "Bash(where java:*)",
+      "Bash(vibium --help)",
+      "Bash(vibium)",
+      "Bash(vibium version:*)",
+      "Bash(dir \"C:\\\\Program Files\\\\Java\\\\jdk-11\\\\bin\\\\java.exe\")",
+      "Bash(java -version)",
+      "Bash(dir \"C:\\\\Program Files\\\\Apache\")",
+      "Bash(dir \"C:\\\\Program Files\\\\Maven\")",
+      "Bash(pip show:*)",
+      "Bash(winget --version)",
+      "Bash(python -c \"import vibium; print\\(dir\\(vibium\\)\\)\")",
+      "Bash(vibium install:*)"
+    ]
+  }
+}

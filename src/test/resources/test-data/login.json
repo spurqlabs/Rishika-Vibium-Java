@@ -1,0 +1,9 @@
+{
+  "credentials": {
+    "username": "Admin",
+    "password": "admin123"
+  },
+  "expectedMessages": {
+    "dashboardTitle": "Dashboard"
+  }
+}

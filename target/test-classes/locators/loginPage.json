@@ -1,0 +1,10 @@
+{
+  "usernameInput": "input[name='username']",
+  "passwordInput": "input[name='password']",
+  "loginButton": "button[type='submit']",
+  "errorAlert": ".oxd-alert-content-text",
+  "errorMessage": ".oxd-input--error ~ span",
+  "pageTitle": ".orangehrm-login-title",
+  "logoImage": ".orangehrm-login-branding img",
+  "forgotPasswordLink": ".orangehrm-login-forgot .oxd-text"
+}

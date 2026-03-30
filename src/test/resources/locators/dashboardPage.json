@@ -1,0 +1,6 @@
+{
+  "dashboardTitle": ".oxd-topbar-header-breadcrumb h6",
+  "userDropdown": ".oxd-userdropdown-tab",
+  "logoutMenuItem": "a[href*='logout']",
+  "sidebarMenu": ".oxd-main-menu"
+}

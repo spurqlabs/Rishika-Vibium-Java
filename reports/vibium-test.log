@@ -1,0 +1,103 @@
+2026-03-30 12:54:27 INFO  hooks.Hooks - === Vibium Automation Suite Starting ===
+2026-03-30 12:54:27 INFO  utils.ConfigReader - Configuration loaded successfully
+2026-03-30 12:54:28 INFO  utils.ReportUtils - ExtentReport initialised at: reports/extent-report-20260330_125427.html
+2026-03-30 12:54:29 INFO  hooks.Hooks - --- Starting Scenario: Successful login with valid credentials ---
+2026-03-30 12:54:29 INFO  utils.ReportUtils - Started test: Successful login with valid credentials
+2026-03-30 12:54:29 INFO  utils.ScenarioContext - Loaded test data for feature: login
+2026-03-30 12:54:29 INFO  utils.VibiumDriver - Starting Vibium browser
+2026-03-30 12:54:35 INFO  utils.VibiumDriver - Vibium browser started (headless=false)
+2026-03-30 12:54:35 INFO  utils.LocatorReader - Loaded locators for page: loginPage
+2026-03-30 12:54:35 INFO  utils.LocatorReader - Loaded locators for page: dashboardPage
+2026-03-30 12:54:35 INFO  utils.ReportUtils - Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-03-30 12:54:35 INFO  utils.ReportUtils - Opening login page: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-03-30 12:54:35 INFO  utils.VibiumDriver - navigate ? https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-03-30 12:54:56 INFO  utils.ReportUtils - PASS: Login page loaded successfully
+2026-03-30 12:54:56 INFO  utils.ReportUtils - Entering credentials — username: Admin
+2026-03-30 12:54:56 INFO  utils.ReportUtils - Entering username: Admin
+2026-03-30 12:54:56 INFO  utils.VibiumDriver - fill 'input[name='username']' ? 'Admin'
+2026-03-30 12:54:56 INFO  utils.ReportUtils - Entering password
+2026-03-30 12:54:56 INFO  utils.VibiumDriver - fill 'input[name='password']' ? 'admin123'
+2026-03-30 12:54:56 INFO  utils.ReportUtils - Clicking Login button
+2026-03-30 12:54:56 INFO  utils.VibiumDriver - screenshot ? reports/screenshots/before_login_click_20260330_125456.png
+2026-03-30 12:54:57 INFO  utils.ReportUtils - Clicking Login button
+2026-03-30 12:54:57 INFO  utils.VibiumDriver - click 'button[type='submit']'
+2026-03-30 12:54:57 INFO  utils.VibiumDriver - waitForUrl: dashboard
+2026-03-30 12:55:00 INFO  utils.VibiumDriver - screenshot ? reports/screenshots/after_successful_login_20260330_125500.png
+2026-03-30 12:55:00 INFO  utils.ReportUtils - PASS: Successfully redirected to Dashboard. URL: https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index
+2026-03-30 12:55:00 INFO  utils.ReportUtils - PASS: Dashboard title verified: Dashboard
+2026-03-30 12:55:00 INFO  hooks.Hooks - Scenario PASSED: Successful login with valid credentials
+2026-03-30 12:55:00 INFO  utils.ReportUtils - PASS: Scenario passed: Successful login with valid credentials
+2026-03-30 12:55:01 INFO  utils.VibiumDriver - Vibium browser stopped
+2026-03-30 12:55:01 INFO  hooks.Hooks - --- Finished Scenario: Successful login with valid credentials ---
+2026-03-30 12:55:01 INFO  hooks.Hooks - --- Starting Scenario: Add a new candidate and logout ---
+2026-03-30 12:55:01 INFO  utils.ReportUtils - Started test: Add a new candidate and logout
+2026-03-30 12:55:01 INFO  utils.ScenarioContext - Loaded test data for feature: recruitment
+2026-03-30 12:55:01 INFO  utils.VibiumDriver - Starting Vibium browser
+2026-03-30 12:55:03 INFO  utils.VibiumDriver - Vibium browser started (headless=false)
+2026-03-30 12:55:03 INFO  utils.ReportUtils - Navigating to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-03-30 12:55:03 INFO  utils.ReportUtils - Opening login page: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-03-30 12:55:03 INFO  utils.VibiumDriver - navigate ? https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2026-03-30 12:55:08 INFO  utils.ReportUtils - PASS: Login page loaded successfully
+2026-03-30 12:55:08 INFO  utils.ReportUtils - Entering credentials — username: Admin
+2026-03-30 12:55:08 INFO  utils.ReportUtils - Entering username: Admin
+2026-03-30 12:55:08 INFO  utils.VibiumDriver - fill 'input[name='username']' ? 'Admin'
+2026-03-30 12:55:08 INFO  utils.ReportUtils - Entering password
+2026-03-30 12:55:08 INFO  utils.VibiumDriver - fill 'input[name='password']' ? 'admin123'
+2026-03-30 12:55:08 INFO  utils.ReportUtils - Clicking Login button
+2026-03-30 12:55:08 INFO  utils.VibiumDriver - screenshot ? reports/screenshots/before_login_click_20260330_125508.png
+2026-03-30 12:55:09 INFO  utils.ReportUtils - Clicking Login button
+2026-03-30 12:55:09 INFO  utils.VibiumDriver - click 'button[type='submit']'
+2026-03-30 12:55:09 INFO  utils.VibiumDriver - waitForUrl: dashboard
+2026-03-30 12:55:12 INFO  utils.VibiumDriver - screenshot ? reports/screenshots/after_successful_login_20260330_125512.png
+2026-03-30 12:55:12 INFO  utils.ReportUtils - PASS: Successfully redirected to Dashboard. URL: https://opensource-demo.orangehrmlive.com/web/index.php/dashboard/index
+2026-03-30 12:55:12 INFO  utils.LocatorReader - Loaded locators for page: recruitmentPage
+2026-03-30 12:55:12 INFO  utils.ReportUtils - Navigating to Recruitment module
+2026-03-30 12:55:12 INFO  utils.ReportUtils - Clicking Recruitment sidebar menu item
+2026-03-30 12:55:12 INFO  utils.VibiumDriver - click 'a[href*='recruitment']'
+2026-03-30 12:55:16 INFO  utils.ReportUtils - PASS: Recruitment module loaded
+2026-03-30 12:55:16 INFO  utils.ReportUtils - Opening Add Candidate form
+2026-03-30 12:55:16 INFO  utils.ReportUtils - Navigating to Add Candidate page: https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/addCandidate
+2026-03-30 12:55:16 INFO  utils.VibiumDriver - navigate ? https://opensource-demo.orangehrmlive.com/web/index.php/recruitment/addCandidate
+2026-03-30 12:55:20 INFO  utils.ReportUtils - PASS: Add Candidate form loaded
+2026-03-30 12:55:20 INFO  utils.ReportUtils - Filling First Name: John
+2026-03-30 12:55:20 INFO  utils.VibiumDriver - fill 'input[placeholder='First Name']' ? 'John'
+2026-03-30 12:55:20 INFO  utils.ReportUtils - Filling Middle Name: Michael
+2026-03-30 12:55:20 INFO  utils.VibiumDriver - fill 'input[placeholder='Middle Name']' ? 'Michael'
+2026-03-30 12:55:20 INFO  utils.ReportUtils - Filling Last Name: Smith
+2026-03-30 12:55:20 INFO  utils.VibiumDriver - fill 'input[placeholder='Last Name']' ? 'Smith'
+2026-03-30 12:55:20 INFO  utils.ReportUtils - Selecting vacancy: CV_SDE Software Engineer
+2026-03-30 12:55:20 INFO  utils.VibiumDriver - click '.oxd-select-wrapper'
+2026-03-30 12:55:20 INFO  utils.VibiumDriver - evaluate: Array.from(document.querySelectorAll('.oxd-select-option span')).find(el => el.textContent.trim() === 'CV_SDE Software Engineer').click()
+2026-03-30 12:55:20 INFO  utils.ReportUtils - PASS: Vacancy selected: CV_SDE Software Engineer
+2026-03-30 12:55:20 INFO  utils.ReportUtils - Filling Email: john.recruit@email.com
+2026-03-30 12:55:20 INFO  utils.VibiumDriver - fill '.oxd-input-field-bottom-space input[placeholder='Type here']' ? 'john.recruit@email.com'
+2026-03-30 12:55:20 INFO  utils.ReportUtils - Filling Contact Number: +15559876543
+2026-03-30 12:55:20 INFO  utils.VibiumDriver - evaluate: var setter = Object.getOwnPropertyDescriptor(window.HTMLInputElement.prototype, 'value').set;var inp = document.querySelectorAll('input[placeholder="Type here"]')[1];setter.call(inp, '+15559876543');inp.dispatchEvent(new Event('input', {bubbles: true}));
+2026-03-30 12:55:21 INFO  utils.ReportUtils - Filling Keywords: Java, Spring Boot, Microservices, AWS
+2026-03-30 12:55:21 INFO  utils.VibiumDriver - fill 'input[placeholder='Enter comma seperated words...']' ? 'Java, Spring Boot, Microservices, AWS'
+2026-03-30 12:55:21 INFO  utils.ReportUtils - Filling Notes
+2026-03-30 12:55:21 INFO  utils.VibiumDriver - type '.oxd-textarea' ? 'Strong candidate with 5 years of SE experience.'
+2026-03-30 12:55:21 INFO  utils.ReportUtils - Checking Consent to keep data
+2026-03-30 12:55:21 INFO  utils.VibiumDriver - evaluate: document.querySelector('.oxd-checkbox-wrapper label').click()
+2026-03-30 12:55:21 INFO  utils.ReportUtils - PASS: Consent checkbox checked
+2026-03-30 12:55:21 INFO  utils.ReportUtils - Saving candidate form
+2026-03-30 12:55:21 INFO  utils.ReportUtils - Clicking Save button
+2026-03-30 12:55:21 INFO  utils.VibiumDriver - screenshot ? reports/screenshots/before_save_candidate_20260330_125521.png
+2026-03-30 12:55:22 INFO  utils.VibiumDriver - click 'button[type='submit']'
+2026-03-30 12:55:44 INFO  utils.ReportUtils - Navigated to: 
+2026-03-30 12:55:44 INFO  utils.VibiumDriver - screenshot ? reports/screenshots/candidate_saved_successfully_20260330_125544.png
+2026-03-30 12:55:44 INFO  utils.ReportUtils - PASS: Candidate saved successfully. URL: 
+2026-03-30 12:55:44 INFO  utils.ReportUtils - PASS: Candidate saved — redirected to Application Stage page
+2026-03-30 12:55:44 INFO  utils.ReportUtils - Logging out of the application
+2026-03-30 12:55:44 INFO  utils.ReportUtils - Logging out
+2026-03-30 12:55:45 INFO  utils.VibiumDriver - click '.oxd-userdropdown-tab'
+2026-03-30 12:55:45 INFO  utils.VibiumDriver - click 'a[href*='logout']'
+2026-03-30 12:55:46 INFO  utils.VibiumDriver - waitForUrl: /auth/login
+2026-03-30 12:55:51 INFO  utils.VibiumDriver - screenshot ? reports/screenshots/after_logout_20260330_125551.png
+2026-03-30 12:55:51 INFO  utils.ReportUtils - PASS: Successfully logged out — Login page displayed
+2026-03-30 12:55:51 INFO  hooks.Hooks - Scenario PASSED: Add a new candidate and logout
+2026-03-30 12:55:51 INFO  utils.ReportUtils - PASS: Scenario passed: Add a new candidate and logout
+2026-03-30 12:55:52 INFO  utils.VibiumDriver - Vibium browser stopped
+2026-03-30 12:55:52 INFO  hooks.Hooks - --- Finished Scenario: Add a new candidate and logout ---
+2026-03-30 12:55:52 INFO  utils.ReportUtils - ExtentReport flushed.
+2026-03-30 12:55:52 INFO  hooks.Hooks - === Vibium Automation Suite Complete ===

@@ -1,0 +1,16 @@
+{
+  "credentials": {
+    "username": "Admin",
+    "password": "admin123"
+  },
+  "candidate": {
+    "firstName": "John",
+    "middleName": "Michael",
+    "lastName": "Smith",
+    "vacancy": "CV_SDE Software Engineer",
+    "email": "john.recruit@email.com",
+    "contactNumber": "+15559876543",
+    "keywords": "Java, Spring Boot, Microservices, AWS",
+    "notes": "Strong candidate with 5 years of SE experience."
+  }
+}

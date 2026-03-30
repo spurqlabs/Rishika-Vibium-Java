@@ -1,0 +1,12 @@
+{
+  "baseUrl": "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
+  "browser": "chrome",
+  "headless": false,
+  "defaultTimeout": 10000,
+  "screenshotsDir": "reports/screenshots",
+  "reportsDir": "reports",
+  "implicitWait": 5000,
+  "pageLoadTimeout": 30000,
+  "environment": "staging",
+  "spurquality.report.enabled": "true"
+}
